@@ -4,3 +4,5 @@ Welcome to the scala-learn wiki!
 
 ![aaa](https://raw.githubusercontent.com/wiki/fuxiaofengfu/scala-learn/111.jpeg =12x12)
 
+[[https://github.com/fuxiaofengfu/scala-learn/wiki/111.jpeg|alt=octocat]]
+
