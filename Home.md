@@ -4,3 +4,10 @@ Welcome to the scala-learn wiki!
 
 ![aaa](https://raw.githubusercontent.com/wiki/fuxiaofengfu/scala-learn/111.jpeg)
 
+<img src="https://raw.githubusercontent.com/wiki/fuxiaofengfu/scala-learn/111.jpeg" width="48">
+
+![test](https://github.com/favicon.ico)
+Code (internal/external for sizing):
+
+<img src="https://github.com/favicon.ico" width="48">
+
