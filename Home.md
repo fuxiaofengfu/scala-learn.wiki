@@ -6,3 +6,8 @@ Welcome to the scala-learn wiki!
 
 <img src="https://raw.githubusercontent.com/wiki/fuxiaofengfu/scala-learn/111.jpeg" width="148">
 
+<table>
+  <thead><tr><td>aaaa</td></tr></thead>
+  <tbody><tr><td>aabbbbaa</td></tr></tbody>
+</table>
+
